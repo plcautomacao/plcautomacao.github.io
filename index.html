@@ -169,6 +169,9 @@ document.querySelectorAll('.rung').forEach((r,k)=>setTimeout(()=>r.classList.add
 
 
 try{const h=+new Intl.DateTimeFormat('pt-BR',{timeZone:'America/Sao_Paulo',hour:'numeric',hourCycle:'h23'}).format(new Date());const st=document.getElementById('st');const on=h>=7&&h<22;st.textContent=on?'Aberto agora':'Fechado agora';st.classList.toggle('off',!on);st.style.display='inline-flex'}catch(e){}
+const gc=n=>{try{window.goatcounter&&window.goatcounter.count&&window.goatcounter.count({path:'clique-'+n,title:'Clique: '+n,event:true})}catch(e){}};
+document.querySelectorAll('#links a').forEach((a,k)=>a.addEventListener('click',()=>gc(links[k].t)));
+document.querySelector('a[href="contato.vcf"]')?.addEventListener('click',()=>gc('Salvar contato'));
 const b=document.getElementById('copy');
 b.addEventListener('click',async()=>{
  try{await navigator.clipboard.writeText(location.href);b.textContent='Link copiado'}
@@ -224,5 +227,6 @@ build();
 if(still)base();else requestAnimationFrame(frame);
 }
 </script>
+<script data-goatcounter="https://plcsolucoes.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
