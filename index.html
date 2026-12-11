@@ -49,6 +49,13 @@ a{color:inherit}
 h1{font:700 clamp(34px,8vw,46px)/1.05 "Barlow Condensed",Barlow,sans-serif;letter-spacing:-.01em;margin:14px 0 4px;text-wrap:balance}
 .role{font-weight:600;color:var(--ink);margin:0;font-size:18px}
 .loc{margin:4px 0 0;font-weight:500;color:var(--mut)}
+.hrs{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 14px;margin:10px 0 0;font-size:15px;color:var(--mut)}
+.hrs b{color:var(--ink);font-weight:600}
+.st{display:none;align-items:center;gap:6px;font-weight:600;color:var(--ink)}
+.st::before{content:"";width:8px;height:8px;border-radius:50%;background:#21e08f;box-shadow:0 0 8px #21e08f}
+.st.off::before{background:#4d5b82;box-shadow:none}
+.em{display:inline-flex;align-items:center;gap:5px;color:var(--y);font-weight:500}
+.em svg{width:15px;height:15px}
 .cred{display:flex;gap:10px;align-items:flex-start;text-align:start;margin:16px 0 0;padding:10px 14px;border-radius:6px;background:var(--card);border:1px solid var(--line);font-size:15px;line-height:1.4}
 .cred svg{flex:none;width:22px;height:22px;color:var(--on);margin-top:1px}
 .cred b{font-weight:600}
@@ -98,6 +105,7 @@ h1{font:700 clamp(34px,8vw,46px)/1.05 "Barlow Condensed",Barlow,sans-serif;lette
 <h1 class="sr">PLC Soluções em Elétrica e Automação</h1>
 <p class="role">Da elétrica predial à automação industrial</p>
 <p class="loc">Bento Gonçalves e região, RS</p>
+<div class="hrs"><span class="st" id="st"></span><span>Seg a dom · <b class="nw">7h às 22h</b></span><span class="em"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg>Atendimento emergencial aos domingos</span></div>
 <p class="bio">Instalações elétricas residenciais, comerciais e industriais, montagem de painéis e automação de máquinas e processos.</p>
 <p class="cred"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 12l3 3 5-6" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Responsável técnico: <b>Patric Legal Chuquel</b>, Técnico em Eletrotécnica, <span class="nw">CRT-RS nº 02051594007</span></span></p>
 <ul class="tags">
@@ -139,6 +147,7 @@ const coil='<svg class="cl" viewBox="0 0 34 34" aria-hidden="true"><path d="M0 1
 document.getElementById('links').innerHTML=links.map(l=>`<li class="rung"><a href="${esc(l.u)}" target="_blank" rel="noopener"><span class="w"></span>${contact}<span class="box"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ico[l.i]}</svg><span class="tx"><b>${esc(l.t)}</b><span>${esc(l.s)}</span></span></span>${coil}<span class="w"></span></a>${l.a?`<p class="addr">${esc(l.a)}</p>`:''}</li>`).join('');
 
 
+try{const h=+new Intl.DateTimeFormat('pt-BR',{timeZone:'America/Sao_Paulo',hour:'numeric',hourCycle:'h23'}).format(new Date());const st=document.getElementById('st');const on=h>=7&&h<22;st.textContent=on?'Aberto agora':'Fechado agora';st.classList.toggle('off',!on);st.style.display='inline-flex'}catch(e){}
 const b=document.getElementById('copy');
 b.addEventListener('click',async()=>{
  try{await navigator.clipboard.writeText(location.href);b.textContent='Link copiado'}
