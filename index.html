@@ -10,8 +10,16 @@
 <link rel="apple-touch-icon" href="icone.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="PLC Soluções em Elétrica e Automação">
-<meta property="og:description" content="Orçamentos de elétrica e automação em Bento Gonçalves e região. Fale pelo WhatsApp.">
-<meta property="og:image" content="https://plcautomacao.github.io/logo.jpg">
+<meta property="og:description" content="Elétrica predial, industrial e automação em Bento Gonçalves e região. Seg a dom, 7h às 22h. Orçamento pelo WhatsApp.">
+<meta property="og:image" content="https://plcautomacao.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo da PLC Soluções em Elétrica e Automação">
+<meta property="og:url" content="https://plcautomacao.github.io/">
+<meta property="og:site_name" content="PLC Soluções">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Electrician", "name": "PLC Soluções em Elétrica e Automação", "url": "https://plcautomacao.github.io", "logo": "https://plcautomacao.github.io/logo.jpg", "image": "https://plcautomacao.github.io/og.jpg", "telephone": "+55-54-99948-0433", "email": "contato.plcautomacao@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Bento Gonçalves", "addressRegion": "RS", "addressCountry": "BR"}, "areaServed": ["Bento Gonçalves", "Garibaldi", "Carlos Barbosa", "Farroupilha", "Caxias do Sul", "Monte Belo do Sul", "Pinto Bandeira", "Santa Tereza", "Barão", "Vale dos Vinhedos"], "openingHours": "Mo-Su 07:00-22:00", "sameAs": ["https://www.instagram.com/plc.solucoes/"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -88,6 +96,13 @@ h1{font:700 clamp(34px,8vw,46px)/1.05 "Barlow Condensed",Barlow,sans-serif;lette
 .foot{margin-top:30px;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
 .btn{font:600 16px Barlow,sans-serif;min-height:44px;padding:0 18px;border-radius:6px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
 .btn:hover{background:var(--ink);color:var(--bg)}
+a.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+.btn svg{width:20px;height:20px}
+.btn-y{background:var(--y);border-color:var(--y);color:var(--navy);min-width:240px}
+.btn-y:hover{background:#ffc24d;border-color:#ffc24d;color:var(--navy)}
+.area{margin-top:30px;text-align:center}
+.area h2{font:700 20px/1.2 "Barlow Condensed",Barlow,sans-serif;margin:0 0 6px;color:var(--ink)}
+.area p{margin:0;color:var(--mut);font-size:15px;line-height:1.7}
 .btn:focus-visible{outline:2px solid var(--on);outline-offset:3px}
 .note{font-size:13px;color:var(--mut);margin:0}
 @media(max-width:420px){.rung a{grid-template-columns:14px 28px minmax(0,1fr) 28px 14px}.ct,.cl{width:28px;height:28px}.addr{margin-left:42px}.box{padding:9px 11px;gap:10px}}
@@ -115,7 +130,12 @@ h1{font:700 clamp(34px,8vw,46px)/1.05 "Barlow Condensed",Barlow,sans-serif;lette
 
 <ul class="ladder" id="links" aria-label="Links"></ul>
 
+<section class="area" aria-label="Cidades atendidas">
+<h2>Cidades atendidas</h2>
+<p><span class="nw">Bento Gonçalves</span> · <span class="nw">Garibaldi</span> · <span class="nw">Carlos Barbosa</span> · <span class="nw">Farroupilha</span> · <span class="nw">Caxias do Sul</span> · <span class="nw">Monte Belo do Sul</span> · <span class="nw">Pinto Bandeira</span> · <span class="nw">Santa Tereza</span> · <span class="nw">Barão</span> · <span class="nw">Vale dos Vinhedos</span></p>
+</section>
 <div class="foot">
+<a class="btn btn-y" href="contato.vcf" download="PLC-Solucoes.vcf"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M15 19c0-2.8-2.2-5-5-5s-5 2.2-5 5M10 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19 8v6M16 11h6"/></svg>Salvar contato</a>
 <p class="note">PLC Soluções em Elétrica e Automação LTDA · <span class="nw">CNPJ 62.395.951/0001-64</span></p>
 <button class="btn" id="copy" type="button">Copiar link desta página</button>
 </div>
